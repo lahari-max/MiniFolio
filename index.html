@@ -52,7 +52,7 @@
         }
     </style>
 </head>
-<>
+<body>
     <div id="container">
         <h1>Lahari</h1>
         <p id="about">Hi , I am learning <b>MERN Stack</b> Development</p>
@@ -62,10 +62,10 @@
             <p class="skill">Javascript</p>
         </div>
     <div id="actions">
-        <button onclick="showAbout"> About Me</buttononclick>
-        <button onclick="showCert"> Certificate</button>
-        <button onclick="showContact"> Contact Me</button>
-        <button onclick="showProjects"> Projects</buttononclick>
+        <button onclick="showAbout()"> About Me</button>
+        <button onclick="showCert()"> Certificate</button>
+        <button onclick="showContact()"> Contact Me</button>
+        <button onclick="showProjects()"> Projects</button>
     </div>
     <div id="hidden"></div>
     </div>
@@ -74,23 +74,23 @@
         function showAbout()
         {
             box.style.display = "block";
-            box.innerText = "I am learnig Computer Engineering";
+            box.innerText = "I am learning Computer Engineering";
 
         }
         function showCert()
         {
             box.style.display = "block";
-            box.inner.Text = "Java Full Stack Developer";
+            box.innerText = "Java Full Stack Developer";
         }
         function showContact()
         {
             box.style.display = "block";
-            box.inner.Text = "7304841268";
+            box.innerText = "7304841268";
         }
         function showProjects()
         {
             box.style.display = "block";
-            box.inner.Text = VBS;
+            box.innerText ="VBS"; 
         }
     </script>
 </body>
